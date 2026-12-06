@@ -5903,9 +5903,9 @@ pydantic-ai==2.31.1 \
     --hash=sha256:2d2ba6f71b2665e12cf59113f4a2dab684def3ff72a5ff12069dab9b13fb7c4d \
     --hash=sha256:ff3428ee3837784f9602091acb92900b39b3499a1f19d89829cae17a331e5805
     # via agentds
-pydantic-ai-slim==2.31.1 \
-    --hash=sha256:4647d801c5febbd150203d130ddff6db2c481675626b648653e832f419609702 \
-    --hash=sha256:f04611e65e9a619b077732651240753cfb058bd844bd3c4e1eea549a48d38376
+pydantic-ai-slim==2.53.0 \
+    --hash=sha256:37539693ff944dca2ee1ad30ad3c2b5c8adfdb9f54808767098dbc5410130a9b \
+    --hash=sha256:979fb5553cc32baf9f3aaeff7a83c19d6ce6d19c0284f5cd54087bc9870b2522
     # via
     #   pydantic-ai
     #   pydantic-evals
